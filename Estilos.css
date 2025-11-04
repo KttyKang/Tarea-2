@@ -1,0 +1,267 @@
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    
+body{
+      background-color:white;
+      /* Tamaño default de la web es de 16 pixeles en los textos*/
+      font-size: 20px;
+      /* Ponerle tipografia */
+      font-family: Helvetica ;
+      /* Interlineado(Espacio entre cada fila) tamaño default es de 24 pixeles */
+      line-height: 24px;
+      /* Color textos */
+      color: black;
+    }
+.Contenedor{
+  width: 1700px;
+  /* border: 1px red solid; */
+  /* text-align: center; */
+  margin: auto;
+  background-color: #fff9f1;
+  /* height: 100px; */
+}
+.contenedor_rosa{
+  width: 1700px;
+  background-color: #ff3281;
+  border: 1px #ff3281 solid;
+  background-size: cover;
+  margin: auto;
+height: 10px;
+}
+.contenedorLog{
+  width: 150px;
+  height: 150px;
+  /* border: 1px black solid; */
+  display: inline-block;
+  background-size: cover;
+  vertical-align: left;
+  padding-left: 250px;
+  padding-right: 200px;
+}
+.contenedorRed{
+  padding-left: 800px;
+  width: 1000px;
+  /* border:1px black solid;  */
+  margin: auto;
+  display: inline-block;
+  vertical-align: top;
+}
+.img{
+  width: 150px;
+  height: 120px;
+  text-align: left;
+  /* padding-left: 100px; */
+}
+.img2{
+  text-align: right;
+  padding-left: 10px;
+}
+.contenedorGal{
+  width: 1200px;
+  border: 3px black solid;
+  margin: auto;
+}
+.contenedorGal a{
+  padding-left: 100px;
+  padding-right: 100px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.contImg{
+  width: 1700px;
+  height: 700px;
+  /* border: 1px  black solid; */
+  background-image: url("imagenes/fondopiedras.jpg");
+  position: center;
+  background-size: cover;
+}
+.conten_prom{
+  width: 1200px;
+  /* border: 1px white solid; */
+  margin: auto;
+  text-align: center;
+  height: 700px;
+}
+.tit{
+  color: white;
+  padding-top: 200px;
+  font-size: 50px;
+  font-weight: bold;
+}
+.textA{
+  font-size: 25px;
+  color: white;
+  line-height: 40px;
+}
+
+.btn a {
+  background-color: none;
+  border: 2px #ff3281 solid;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+
+.btn :hover{
+  background-color: #ff3281;
+  /* cursor: pointer; */
+}
+.Contenedor3{
+  width: 1200px;
+  /* border: 1px red solid; */
+  /* text-align: center; */
+  margin: auto;
+  /* background-color: #fff9f1; */
+  /* height: 100px; */
+}
+.contText{
+  width: 600px;
+  /* border: 1px black solid; */
+  line-height: 40px;
+  display: inline-block;
+}
+.contImg2{
+  word-break: 400px;
+  /* height: 600px; */
+  /* border: 1px black solid; */
+  display: inline-block;
+  vertical-align: top;
+}
+.contImg2 img{
+  height: 400px;
+}
+.ContBeig{
+  width: 1700px;
+  border: 1px #fff9f1 solid;
+  /* text-align: center; */
+  margin: auto;
+  /* height: 100px; */
+  background-color: #fff9f1;
+}
+.Tit2{
+  text-align: center;
+  padding-top: 20px;
+  font-weight: bold;
+}
+.Contenedor2{
+  width: 1200px;
+  /* border: 1px red solid; */
+  /* text-align: center; */
+  margin: auto;
+  background-color: #fff9f1;
+  height: 500px;
+}
+.Contenedor2 img{
+  width: 600px;
+  height: 500px;
+  border-radius: 20px;
+}
+.img5{
+  display: inline-block;
+}
+.text3{
+  width: 550px;
+  text-align: left;
+  display: inline-block;
+  vertical-align: top;
+  line-height: 28px;
+  padding-left: 20px;
+}
+.text3 h3{
+  text-align: left;
+  font-weight: bold;
+  font-size: 20px;
+}
+.contNot{
+  width: 550px;
+  /* border: 1px black solid; */
+  display: inline-block;
+}
+.tit5{
+font-size: 40px;
+line-height: 40px;
+}
+.info{
+  font-weight: lighter;
+}
+.especiales{
+  font-weight: bold;
+  color: #ff3281;
+}
+.contG{
+  border: 3px #ff3281 solid;
+  width: 550px;
+  height: 200px;
+}
+.contG h3{
+  margin-left: 20px;
+}
+.gma{
+  font-weight: bold;
+}
+.contvid{
+  width: 640px;
+  /* border: 1px black solid; */
+  display: inline-block;
+  vertical-align: top;
+  height: 510px;
+}
+.contvid h1{
+  margin-left: 30px;
+}
+.vid{
+    margin-left: 30px;
+  width: 600px;
+  height: 390px;
+ border-radius: 20px;
+}
+
+.Contenedor4{
+  width: 1200px;
+  /* border: 1px red solid; */
+  /* text-align: center; */
+  margin: auto;
+  /* background-color: #fff9f1; */
+  /* height: 100px; */
+  }
+  .Corre{
+    width: 400px;
+    margin-left: 30px;
+    border-radius: 10px;
+    border:1px solid;
+    height: 40px;
+    font-size: 20px;
+  }
+  .btn2{
+    background-color: black;
+    color: white;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    margin-left: 30px;
+    cursor: pointer;
+  }
+  
+.img7{
+  margin-left: 200px;
+  display: inline-block;
+}
+.nombre{
+  color: #ff3281;
+  font-weight: bold;
+  margin-left: 1000px;
+  margin-top: 30px;
+  display: inline-block;
+  vertical-align: top;
+}
